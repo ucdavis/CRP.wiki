@@ -4,7 +4,7 @@ Note, Warning means user entered will be invalid, but admin entered is allowed
 
 GL Strings
 1. Must pass AE API validation - Error
-2. Fund can't be 13U20 - Warning
+2. Fund must be 13U20 - Warning
 3. Department must role up to AAES00C . As part of this check, the entered department must be enabled. - Warning
 4. Natural Account must be 410004 - Warning
 
