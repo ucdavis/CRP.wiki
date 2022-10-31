@@ -14,3 +14,4 @@ PPM Strings
 3. Looking up by project number and task number, must find GL posting data - Error
 4. Looking up by project number and task number, must find GlPostingFundCode - Error
 5. Looking up by project number and task number,  GlPostingFundCode must be 13U20 - Warning
+6. Expenditure Type (Natural Account) must be 410004 - Warning
