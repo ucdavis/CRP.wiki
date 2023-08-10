@@ -10,4 +10,4 @@ Made Chart and Account nullable
 Deployment Steps:
 1. Update the database
 2. Update/Add Setting UseCoa (true/false)
-3. 
+3. Write a script to set Financial Account Info: Set Name to Account, add FSS for all accounts ???
