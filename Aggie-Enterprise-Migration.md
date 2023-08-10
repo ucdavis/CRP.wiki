@@ -5,6 +5,8 @@ Made Chart and Account nullable
 
 
 
+PreDeployment Steps:
+1. Go through accounts and ones that are no longer active/valid deactivate
 
 
 Deployment Steps:
