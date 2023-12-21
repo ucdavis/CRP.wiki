@@ -40,7 +40,7 @@ DB Change:
 
 Update config 
 
-* Sloth BaseUrl should not end with version
+* Sloth BaseUrl should not end with version (Can be done later after code is deployed)
 * Verify txns continue to go through Sloth's KFS
 
 
